@@ -1,0 +1,52 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.search-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.search-form input,
+.search-form select,
+.search-form button {
+  padding: 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-form button {
+  cursor: pointer;
+  align-self: end;
+}
+
+.error {
+  color: #b00020;
+}
+
+.results {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+@media (max-width: 700px) {
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+}
